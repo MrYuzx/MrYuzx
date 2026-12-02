@@ -1,6 +1,7 @@
 # Hi, I'm Juan David Caballero 👋
 
 **AI Engineer · Secure AI by design · Game developer**
+
 Colombia · [Leer en español](README.es.md)
 
 I build AI products that solve real business problems **and** are secure from day one.
