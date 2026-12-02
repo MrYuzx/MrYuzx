@@ -1,11 +1,11 @@
 # Hi, I'm Juan David Caballero 👋
 
-**AI Engineer · Secure AI by design · Game developer**
+**AI Engineer · Data Engineering · Secure AI by design**
 
 Colombia · [Leer en español](README.es.md)
 
 I build AI products that solve real business problems **and** are secure from day one.
-My background combines software engineering, cybersecurity and game development, and I'm currently
+My background combines software engineering, data engineering and cybersecurity, and I'm currently
 specializing in Artificial Intelligence.
 
 ### What I work on
@@ -13,7 +13,7 @@ specializing in Artificial Intelligence.
 - **LLM applications & agents** — document assistants (RAG) hardened against prompt injection and data leaks.
 - **Computer vision & deep learning** — document understanding, fraud detection, field-ready mobile vision.
 - **Machine learning & optimization** — demand forecasting and staff scheduling.
-- **Game development** — Lua / Roblox Studio, AI-assisted content pipelines.
+- **Data engineering** — data pipelines, cleaning and quality validation, from raw sources to model-ready datasets.
 
 ### Projects
 
@@ -26,7 +26,7 @@ specializing in Artificial Intelligence.
 
 ### Stack
 
-Python · PyTorch · scikit-learn · spaCy · Hugging Face · FastAPI · Gradio · Docker · Git · Lua
+Python · SQL · pandas · PyTorch · scikit-learn · spaCy · Hugging Face · FastAPI · Gradio · Docker · Git
 
 ### Education & certifications
 
