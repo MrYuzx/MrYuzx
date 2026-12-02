@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Juan David Caballero 👋
 
-<!--
-**MrYuzx/MrYuzx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer · Secure AI by design · Game developer**
+Colombia · [Leer en español](README.es.md)
 
-Here are some ideas to get you started:
+I build AI products that solve real business problems **and** are secure from day one.
+My background combines software engineering, cybersecurity and game development, and I'm currently
+specializing in Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+
+- **LLM applications & agents** — document assistants (RAG) hardened against prompt injection and data leaks.
+- **Computer vision & deep learning** — document understanding, fraud detection, field-ready mobile vision.
+- **Machine learning & optimization** — demand forecasting and staff scheduling.
+- **Game development** — Lua / Roblox Studio, AI-assisted content pipelines.
+
+### Projects
+
+| Project | What it does | Status |
+| --- | --- | --- |
+| [secure-doc-assistant](https://github.com/MrYuzx/secure-doc-assistant) | Private document assistant with agents and a security layer (prompt-injection defense, per-user access, audit log) | 🚧 In progress |
+| Document AI with tamper detection | Extracts data from invoices/orders and flags altered documents | 📝 Planned |
+| Demand & shift planner | Forecasts demand and builds staff schedules | 📝 Planned |
+| Field vision | Offline mobile crop/livestock analysis | 📝 Planned |
+
+### Stack
+
+Python · PyTorch · scikit-learn · spaCy · Hugging Face · FastAPI · Gradio · Docker · Git · Lua
+
+### Education & certifications
+
+- MSc in Artificial Intelligence — Universidad Internacional de La Rioja (UNIR), in progress
+- B.Eng. Computer Engineering (Ingeniería Informática), Universidad Santo Tomás — Cum Laude
+- Cisco Networking Academy: Ethical Hacker · Cybersecurity Fundamentals
+
+### Contact
+
+<!-- Add a professional email or LinkedIn here -->
+- LinkedIn: _add link_
+- Email: _add a professional email_
