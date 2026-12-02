@@ -1,6 +1,7 @@
 # Hola, soy Juan David Caballero 👋
 
 **Ingeniero de IA · IA segura por diseño · Desarrollador de videojuegos**
+
 Colombia · [Read in English](README.md)
 
 Construyo productos de IA que resuelven problemas reales de negocio **y** son seguros desde el primer día.
