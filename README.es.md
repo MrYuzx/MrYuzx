@@ -1,11 +1,11 @@
 # Hola, soy Juan David Caballero 👋
 
-**Ingeniero de IA · IA segura por diseño · Desarrollador de videojuegos**
+**Ingeniero de IA · Ingeniería de datos · IA segura por diseño**
 
 Colombia · [Read in English](README.md)
 
 Construyo productos de IA que resuelven problemas reales de negocio **y** son seguros desde el primer día.
-Mi perfil combina ingeniería de software, ciberseguridad y desarrollo de videojuegos, y actualmente me
+Mi perfil combina ingeniería de software, ingeniería de datos y ciberseguridad, y actualmente me
 especializo en Inteligencia Artificial.
 
 ### En qué trabajo
@@ -13,7 +13,7 @@ especializo en Inteligencia Artificial.
 - **Aplicaciones con LLM y agentes** — asistentes documentales (RAG) protegidos contra inyección de instrucciones y fugas de datos.
 - **Visión artificial y deep learning** — lectura de documentos, detección de fraude, visión móvil para el campo.
 - **Aprendizaje automático y optimización** — predicción de demanda y planificación de turnos.
-- **Videojuegos** — Lua / Roblox Studio, flujos de contenido asistidos por IA.
+- **Ingeniería de datos** — flujos de datos, limpieza y validación de calidad, desde las fuentes hasta datasets listos para modelos.
 
 ### Proyectos
 
@@ -26,7 +26,7 @@ especializo en Inteligencia Artificial.
 
 ### Tecnologías
 
-Python · PyTorch · scikit-learn · spaCy · Hugging Face · FastAPI · Gradio · Docker · Git · Lua
+Python · SQL · pandas · PyTorch · scikit-learn · spaCy · Hugging Face · FastAPI · Gradio · Docker · Git
 
 ### Formación y certificaciones
 
